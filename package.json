@@ -8,10 +8,10 @@
     "build": "tsc"
   },
   "dependencies": {
-    "@hono/node-server": "^1.13.3",
-    "axios": "^1.7.7",
+    "@hono/node-server": "^2.1.6",
+    "axios": "^1.20.0",
     "cheerio": "^1.0.0",
-    "hono": "^4.6.8",
+    "hono": "^4.13.26",
     "string-similarity-js": "^2.1.4"
   },
   "devDependencies": {
